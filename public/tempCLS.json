@@ -1,0 +1,61 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": 1,
+      "name": "Xét nghiệm máu",
+      "description": "Xét nghiệm kiểm tra các chỉ số trong máu như hemoglobin, bạch cầu, hồng cầu.",
+      "status": "completed",
+      "date": "2024-12-01"
+    },
+    {
+      "id": 2,
+      "name": "Siêu âm ổ bụng",
+      "description": "Kiểm tra các cơ quan trong ổ bụng, phát hiện các bất thường.",
+      "status": "pending",
+      "date": "2024-12-05"
+    },
+    {
+      "id": 3,
+      "name": "Chụp X-quang",
+      "description": "Chụp X-quang để kiểm tra tình trạng xương khớp hoặc phổi.",
+      "status": "completed",
+      "date": "2024-12-02"
+    },
+    {
+      "id": 4,
+      "name": "Điện tâm đồ",
+      "description": "Kiểm tra hoạt động điện học của tim để phát hiện các vấn đề về nhịp tim.",
+      "status": "completed",
+      "date": "2024-12-03"
+    },
+    {
+      "id": 5,
+      "name": "Nội soi dạ dày",
+      "description": "Kiểm tra niêm mạc dạ dày để phát hiện viêm, loét hoặc các vấn đề khác.",
+      "status": "pending",
+      "date": "2024-12-08"
+    },
+    {
+      "id": 6,
+      "name": "MRI não",
+      "description": "Chụp cộng hưởng từ để kiểm tra tình trạng não bộ và phát hiện tổn thương.",
+      "status": "scheduled",
+      "date": "2024-12-10"
+    },
+    {
+      "id": 7,
+      "name": "Xét nghiệm nước tiểu",
+      "description": "Đánh giá các chỉ số trong nước tiểu để phát hiện bệnh lý thận hoặc nhiễm trùng.",
+      "status": "completed",
+      "date": "2024-12-04"
+    },
+    {
+      "id": 8,
+      "name": "Siêu âm tim",
+      "description": "Kiểm tra cấu trúc và chức năng của tim qua hình ảnh siêu âm.",
+      "status": "completed",
+      "date": "2024-12-06"
+    }
+  ]
+}

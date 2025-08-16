@@ -1,0 +1,34 @@
+.appointment-event {
+    padding: 8px;
+    color: black;
+    font-size: 11.5px;
+    height: 100%;
+    border-radius: 4px;
+  }
+  
+  .appointment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .appointment-location {
+    font-weight: bold;
+    font-size: 12px;
+  }
+  
+  .appointment-resource {
+    font-size: 12px;
+    text-align: right;
+  }
+  
+  .appointment-address {
+    margin-top: 8px;
+  }
+  
+  .appointment-address-line {
+    display: block;
+    font-size: 12px;
+    line-height: 1.2;
+  }
+  
